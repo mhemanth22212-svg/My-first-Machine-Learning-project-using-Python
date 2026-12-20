@@ -11,8 +11,8 @@ from sklearn.metrics import mean_absolute_error, r2_score
 
 # Step 1: Create dataset
 data = {
-    'Hours': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10],
-    'Marks': [20, 25, 35, 40, 50, 60, 65, 75, 85, 95]
+    'Hours': [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11],
+    'Marks': [20, 25, 35, 40, 50, 60, 65, 75, 85, 95, 100]
 }
 
 df = pd.DataFrame(data)
