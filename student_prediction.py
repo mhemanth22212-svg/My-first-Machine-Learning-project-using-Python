@@ -64,6 +64,7 @@ plt.plot(
     color='red',
     label='Prediction Line'
 )
+#lables are shown
 
 plt.xlabel("Study Hours")
 plt.ylabel("Student Marks")
